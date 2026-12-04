@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Доска комментариев</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <h1>Доска комментариев</h1>
+
+      <div id="messages" class="messages" hidden></div>
+
+      <section class="card" aria-labelledby="form-title">
+        <h2 id="form-title">Новый комментарий</h2>
+        <form id="comment-form" novalidate>
+          <label for="author">Имя</label>
+          <input id="author" name="author" type="text" maxlength="80" autocomplete="name" />
+          <p class="hint">От 2 до 30 символов. Пробелы по краям не считаются.</p>
+
+          <label for="text">Комментарий</label>
+          <textarea id="text" name="text" rows="4" maxlength="400"></textarea>
+          <p class="hint">От 1 до 200 символов. Пробелы по краям не считаются.</p>
+
+          <button type="submit">Добавить</button>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="list-title">
+        <h2 id="list-title">Комментарии</h2>
+        <p id="counter" class="counter">Комментариев: 0</p>
+        <ul id="comment-list" class="comment-list"></ul>
+      </section>
+    </main>
+  </body>
+</html>
